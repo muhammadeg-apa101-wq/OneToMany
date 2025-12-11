@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|c:\\users\\baloglan\\desktop\\c# task\\fiorellofronttoback\\fiorellofronttoback\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|solutionrelative:fiorellofronttoback\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|c:\\users\\baloglan\\desktop\\c# task\\fiorellofronttoback\\fiorellofronttoback\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|solutionrelative:fiorellofronttoback\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|c:\\users\\baloglan\\desktop\\c# task\\fiorellofronttoback\\fiorellofronttoback\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|solutionrelative:fiorellofronttoback\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|c:\\users\\baloglan\\desktop\\c# task\\fiorellofronttoback\\fiorellofronttoback\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|solutionrelative:fiorellofronttoback\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|c:\\users\\baloglan\\desktop\\c# task\\fiorellofronttoback\\fiorellofronttoback\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|solutionrelative:fiorellofronttoback\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|c:\\users\\baloglan\\desktop\\c# task\\fiorellofronttoback\\fiorellofronttoback\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6823A15E-8A76-40E5-AAC4-A91CF4D0A052}|FiorelloFrontToBack\\FiorelloFrontToBack.csproj|solutionrelative:fiorellofronttoback\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Migrations\\20251211221125_addCategoryTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FiorelloFrontToBack\\Migrations\\20251211221125_addCategoryTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251211221125_addCategoryTable.cs",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Migrations\\20251211221125_addCategoryTable.cs",
+              "RelativeDocumentMoniker": "FiorelloFrontToBack\\Migrations\\20251211221125_addCategoryTable.cs",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Migrations\\20251211221125_addCategoryTable.cs",
+              "RelativeToolTip": "FiorelloFrontToBack\\Migrations\\20251211221125_addCategoryTable.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:11:25.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FiorelloFrontToBack\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "FiorelloFrontToBack\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:10:53.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "FiorelloFrontToBack\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Models\\Product.cs",
+              "RelativeToolTip": "FiorelloFrontToBack\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:09:50.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "FiorelloFrontToBack\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Models\\Category.cs",
+              "RelativeToolTip": "FiorelloFrontToBack\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:08:56.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\ViewModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "FiorelloFrontToBack\\ViewModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\ViewModels\\HomeVM.cs",
+              "RelativeToolTip": "FiorelloFrontToBack\\ViewModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:17:01.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FiorelloFrontToBack\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FiorelloFrontToBack\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:51:29.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FiorelloFrontToBack\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\FiorelloFrontToBack\\FiorelloFrontToBack\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FiorelloFrontToBack\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwEgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T20:49:36.906Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
